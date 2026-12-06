@@ -1,0 +1,2 @@
+1.0.0 2026-12-06
+  - Initial BIDS conversion of all 23 unfiltered 2048 Hz 24-bit BioSemi ActiveTwo BDF recordings from Zenodo 10.5281/zenodo.58525 (Boncompte et al., 2016, PLOS ONE 10.1371/journal.pone.0160347) under task-signaldetection with scrubbed 256-byte BDF ASCII dates, Status trigger extraction, verbatim PUC Chile ethics approval, and 4-file derivatives/neuralreport QC.

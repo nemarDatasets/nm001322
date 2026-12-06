@@ -1,0 +1,6 @@
+# Upstream source manifest (`10.5281/zenodo.58525`)
+
+Source deposit: Gonzalo Boncompte, Mario Villena-Gonzalez, Vladimir López, and Diego Cosmelli, `Data from "Spontaneous alpha power lateralization predicts detection performance in an un-cued signal detection task", PlosOne2016`, Zenodo, https://doi.org/10.5281/zenodo.58525 (`CC-BY-4.0`).
+
+- Unpacked all 16 upstream `.rar` archives (`S1.rar`..`S14.rar`, `S15-19.rar`, `S19-24.rar`), yielding all `23` native 24-bit `2048.0 Hz` BioSemi ActiveTwo `.bdf` recordings (`S1.bdf`..`S15.bdf`, `S17.bdf`..`S24.bdf`; `S16` is absent upstream). Zero files were omitted.
+- Only the 256-byte BDF ASCII header date/patient fields were scrubbed to `01.01.85` / `X X X X`; all 24-bit sample streams are preserved bit-for-bit.

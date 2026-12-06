@@ -1,0 +1,42 @@
+name	type	units	sampling_frequency	low_cutoff	high_cutoff	description
+Fp1	EEG	uV	2048.0	n/a	417.0	BioSemi ActiveTwo Ag/AgCl scalp EEG electrode
+AF3	EEG	uV	2048.0	n/a	417.0	BioSemi ActiveTwo Ag/AgCl scalp EEG electrode
+F7	EEG	uV	2048.0	n/a	417.0	BioSemi ActiveTwo Ag/AgCl scalp EEG electrode
+F3	EEG	uV	2048.0	n/a	417.0	BioSemi ActiveTwo Ag/AgCl scalp EEG electrode
+FC1	EEG	uV	2048.0	n/a	417.0	BioSemi ActiveTwo Ag/AgCl scalp EEG electrode
+FC5	EEG	uV	2048.0	n/a	417.0	BioSemi ActiveTwo Ag/AgCl scalp EEG electrode
+T7	EEG	uV	2048.0	n/a	417.0	BioSemi ActiveTwo Ag/AgCl scalp EEG electrode
+C3	EEG	uV	2048.0	n/a	417.0	BioSemi ActiveTwo Ag/AgCl scalp EEG electrode
+CP1	EEG	uV	2048.0	n/a	417.0	BioSemi ActiveTwo Ag/AgCl scalp EEG electrode
+CP5	EEG	uV	2048.0	n/a	417.0	BioSemi ActiveTwo Ag/AgCl scalp EEG electrode
+P7	EEG	uV	2048.0	n/a	417.0	BioSemi ActiveTwo Ag/AgCl scalp EEG electrode
+P3	EEG	uV	2048.0	n/a	417.0	BioSemi ActiveTwo Ag/AgCl scalp EEG electrode
+Pz	EEG	uV	2048.0	n/a	417.0	BioSemi ActiveTwo Ag/AgCl scalp EEG electrode
+PO3	EEG	uV	2048.0	n/a	417.0	BioSemi ActiveTwo Ag/AgCl scalp EEG electrode
+O1	EEG	uV	2048.0	n/a	417.0	BioSemi ActiveTwo Ag/AgCl scalp EEG electrode
+Oz	EEG	uV	2048.0	n/a	417.0	BioSemi ActiveTwo Ag/AgCl scalp EEG electrode
+O2	EEG	uV	2048.0	n/a	417.0	BioSemi ActiveTwo Ag/AgCl scalp EEG electrode
+PO4	EEG	uV	2048.0	n/a	417.0	BioSemi ActiveTwo Ag/AgCl scalp EEG electrode
+P4	EEG	uV	2048.0	n/a	417.0	BioSemi ActiveTwo Ag/AgCl scalp EEG electrode
+P8	EEG	uV	2048.0	n/a	417.0	BioSemi ActiveTwo Ag/AgCl scalp EEG electrode
+CP6	EEG	uV	2048.0	n/a	417.0	BioSemi ActiveTwo Ag/AgCl scalp EEG electrode
+CP2	EEG	uV	2048.0	n/a	417.0	BioSemi ActiveTwo Ag/AgCl scalp EEG electrode
+C4	EEG	uV	2048.0	n/a	417.0	BioSemi ActiveTwo Ag/AgCl scalp EEG electrode
+T8	EEG	uV	2048.0	n/a	417.0	BioSemi ActiveTwo Ag/AgCl scalp EEG electrode
+FC6	EEG	uV	2048.0	n/a	417.0	BioSemi ActiveTwo Ag/AgCl scalp EEG electrode
+FC2	EEG	uV	2048.0	n/a	417.0	BioSemi ActiveTwo Ag/AgCl scalp EEG electrode
+F4	EEG	uV	2048.0	n/a	417.0	BioSemi ActiveTwo Ag/AgCl scalp EEG electrode
+F8	EEG	uV	2048.0	n/a	417.0	BioSemi ActiveTwo Ag/AgCl scalp EEG electrode
+AF4	EEG	uV	2048.0	n/a	417.0	BioSemi ActiveTwo Ag/AgCl scalp EEG electrode
+Fp2	EEG	uV	2048.0	n/a	417.0	BioSemi ActiveTwo Ag/AgCl scalp EEG electrode
+Fz	EEG	uV	2048.0	n/a	417.0	BioSemi ActiveTwo Ag/AgCl scalp EEG electrode
+Cz	EEG	uV	2048.0	n/a	417.0	BioSemi ActiveTwo Ag/AgCl scalp EEG electrode
+EXG1	MISC	uV	2048.0	n/a	417.0	Active BioSemi external electrode (one of 2 mastoid references and 4 vertical/horizontal EOG electrodes; per-pin EXG1-EXG6 assignment not tabulated upstream)
+EXG2	MISC	uV	2048.0	n/a	417.0	Active BioSemi external electrode (one of 2 mastoid references and 4 vertical/horizontal EOG electrodes; per-pin EXG1-EXG6 assignment not tabulated upstream)
+EXG3	MISC	uV	2048.0	n/a	417.0	Active BioSemi external electrode (one of 2 mastoid references and 4 vertical/horizontal EOG electrodes; per-pin EXG1-EXG6 assignment not tabulated upstream)
+EXG4	MISC	uV	2048.0	n/a	417.0	Active BioSemi external electrode (one of 2 mastoid references and 4 vertical/horizontal EOG electrodes; per-pin EXG1-EXG6 assignment not tabulated upstream)
+EXG5	MISC	uV	2048.0	n/a	417.0	Active BioSemi external electrode (one of 2 mastoid references and 4 vertical/horizontal EOG electrodes; per-pin EXG1-EXG6 assignment not tabulated upstream)
+EXG6	MISC	uV	2048.0	n/a	417.0	Active BioSemi external electrode (one of 2 mastoid references and 4 vertical/horizontal EOG electrodes; per-pin EXG1-EXG6 assignment not tabulated upstream)
+EXG7	MISC	uV	2048.0	n/a	417.0	Unconnected BioSemi external input channel
+EXG8	MISC	uV	2048.0	n/a	417.0	Unconnected BioSemi external input channel
+Status	TRIG	n/a	2048.0	n/a	n/a	BioSemi 24-bit digital trigger/status channel

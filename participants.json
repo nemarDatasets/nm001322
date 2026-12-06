@@ -1,0 +1,8 @@
+{
+  "participant_id": {
+    "Description": "BIDS participant identifier mapped from upstream S1..S24 filename"
+  },
+  "upstream_filename": {
+    "Description": "Original BioSemi BDF filename inside Zenodo 10.5281/zenodo.58525 (.rar archives)"
+  }
+}

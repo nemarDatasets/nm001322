@@ -1,0 +1,25 @@
+{
+  "TaskName": "signaldetection",
+  "TaskDescription": "Uncued visuospatial signal detection paradigm presenting near-threshold peripheral visual targets embedded in dynamic gray-disk distractors at 60 Hz refresh rate to test whether spontaneous pre-stimulus parieto-occipital alpha lateralization predicts behavioral target detection (Boncompte et al., 2016).",
+  "Manufacturer": "BioSemi",
+  "ManufacturersModelName": "ActiveTwo",
+  "SamplingFrequency": 2048.0,
+  "PowerLineFrequency": 50,
+  "EEGReference": "CMS/DRL active common-mode loop online (re-referenced offline in paper to linked mastoids)",
+  "EEGGround": "CMS/DRL",
+  "EEGPlacementScheme": "10-20 system (32-channel BioSemi ActiveTwo cap)",
+  "RecordingType": "continuous",
+  "RecordingDuration": 3398.0,
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": {
+    "BioSemi ActiveTwo sigma-delta 5th-order sinc decimation filter": {
+      "LowPassCutoffHz": 417.0
+    }
+  },
+  "EEGChannelCount": 32,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 8,
+  "TriggerChannelCount": 1
+}

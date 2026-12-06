@@ -1,0 +1,27 @@
+{
+  "Name": "Data from \"Spontaneous alpha power lateralization predicts detection performance in an un-cued signal detection task\", PlosOne2016",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Gonzalo Boncompte",
+    "Mario Villena-Gonzalez",
+    "Vladimir López",
+    "Diego Cosmelli"
+  ],
+  "Version": "1.0.0",
+  "HowToAcknowledge": "Please cite Boncompte et al. (2016, PLOS ONE, https://doi.org/10.1371/journal.pone.0160347) and the Zenodo data release (https://doi.org/10.5281/zenodo.58525).",
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.58525",
+      "URL": "https://doi.org/10.5281/zenodo.58525"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1371/journal.pone.0160347",
+    "https://doi.org/10.5281/zenodo.58525"
+  ],
+  "EthicsApprovals": [
+    "All of them provided written consent to participate, in accordance with Pontificia Universidad Católica de Chile’s and Helsinsky’s declaration standards. This experiment was approved by the ethics committee of the psychology school of this university and was done accordingly."
+  ]
+}

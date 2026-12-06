@@ -1,0 +1,32 @@
+{
+  "onset": {
+    "Description": "Event onset relative to start of recording",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Event duration",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Hardware trigger code extracted from the BioSemi 24-bit Status channel",
+    "Levels": {
+      "status_128": "not documented upstream",
+      "status_144": "not documented upstream",
+      "status_2": "not documented upstream",
+      "status_24": "not documented upstream",
+      "status_27": "not documented upstream",
+      "status_65536": "not documented upstream",
+      "status_65538": "not documented upstream",
+      "status_65560": "not documented upstream",
+      "status_65664": "not documented upstream",
+      "status_87": "not documented upstream",
+      "status_9": "not documented upstream"
+    }
+  },
+  "value": {
+    "Description": "Integer trigger value on the BioSemi Status channel"
+  },
+  "sample": {
+    "Description": "Zero-based sample index at 2048.0 Hz"
+  }
+}
