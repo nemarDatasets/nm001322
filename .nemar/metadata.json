@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Data from \"Spontaneous alpha power lateralization predicts detection performance in an un-cued signal detection task\", PlosOne2016",
+  "description": "Continuous 24-bit BioSemi ActiveTwo EEG recordings from 23 healthy young adults performing an uncued visuospatial signal detection task. Peripheral visual targets were embedded in dynamic gray-disk distractors. The dataset supports investigation of how spontaneous alpha power lateralization predicts detection performance. It was recorded at Pontificia Universidad Católica de Chile and is formatted in BIDS from an upstream Zenodo release.",
+  "methods_description": "EEG was acquired at 2048 Hz with a 32-channel 10-20 BioSemi ActiveTwo system plus 6 external electrodes (2 mastoid references and 4 EOG electrodes). Participants performed a continuous uncued visuospatial signal detection task with peripheral visual targets embedded in 60 Hz dynamic distractors. Hardware triggers were taken from the BioSemi Status channel.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Gonzalo Boncompte": {
       "orcid": "0000-0003-4363-0670"
@@ -9,6 +14,28 @@
     "Vladimir López": {},
     "Diego Cosmelli": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "alpha oscillations"
+    },
+    {
+      "term": "signal detection"
+    },
+    {
+      "term": "visuospatial attention"
+    },
+    {
+      "term": "lateralization"
+    },
+    {
+      "term": "Attention",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.58525",
@@ -31,14 +58,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Data from \"Spontaneous alpha power lateralization predicts detection performance in an un-cued signal detection task\", PlosOne2016",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "15.81 GB (25 files)"
   ],
@@ -47,31 +71,8 @@
     ".html",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "description": "Continuous 32-channel BioSemi ActiveTwo EEG recordings from 23 healthy young adults performing an uncued visuospatial signal detection task. Peripheral visual targets were embedded in dynamic gray-disk distractors. The dataset supports analysis of how spontaneous alpha power lateralization relates to detection performance. Recordings are provided unfiltered in native BDF format with hardware trigger events.",
-  "methods_description": "EEG was recorded at 2048 Hz with a 32-channel 10-20 BioSemi ActiveTwo system plus 6 external electrodes (2 mastoid references, 4 EOG). Participants performed a continuous uncued visuospatial signal detection task with peripheral visual targets embedded in 60 Hz dynamic gray-disk distractors. Triggers were extracted from the 24-bit BioSemi Status channel.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "alpha oscillations"
-    },
-    {
-      "term": "signal detection"
-    },
-    {
-      "term": "visuospatial attention"
-    },
-    {
-      "term": "lateralization"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    }
-  ],
-  "source_hash": "93100f3aab306a22ac7a76138996f0ea6df744175e54da88eead85c8665b420f"
+  "source_hash": "9ba0a67b196772323c06cf652c3e88a7a90fed6938c960853eac59bb30b69789"
 }
